@@ -1,0 +1,70 @@
+/* Page Styling */
+body {
+    margin: 0;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     }
+
+/* Calculator Box */
+.calculator {
+    background: gray;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    width: 300px;
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    text-align: right;
+    background: black;
+      color: white;
+}
+
+/* Buttons Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+button {
+    padding: 20px;
+    font-size: 30px;
+    border: none;
+    border-radius: 15px;
+    background: gray;
+    color:white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: gray;
+}
+
+/* Equal Button */
+.equal {
+    background: orange;
+    color:white;
+}
+
+.equal:hover {
+    background: orange;
+}
+
+/* Zero Button spans 2 columns */
+.zero {
+    grid-column: span 2;
+}
